@@ -1,0 +1,46 @@
+🔁 EIGRP — le protocole de routage 
+
+
+
+🧩 C'est quoi EIGRP ?
+
+L'Enhanced Interior Gateway Routing Protocol est un protocole dit "hybride" : il combine les avantages des protocoles à vecteur de distance (comme RIP) et des protocoles à état de lien (comme OSPF).
+
+
+
+Origine : développé par Cisco.
+
+
+
+⚙️ Ce qui le rend unique :
+
+
+
+1️⃣ Une métrique composite
+
+EIGRP ne se base pas uniquement sur le nombre de sauts (comme RIP) ni sur un simple coût lié à la bande passante (comme OSPF). Il utilise par défaut deux critères :
+
+→ La bande passante (bandwidth)
+
+→ Le délai (delay)
+
+Ce qui lui permet de choisir des chemins bien plus intelligents.
+
+
+
+2️⃣ Des mises à jour partielles et ciblées
+
+Oubliez les tables de routage complètes envoyées en boucle toutes les 30 secondes .
+
+EIGRP n'envoie que les changements, et uniquement aux routeurs concernés.
+
+Résultat : bien moins de trafic réseau, une convergence rapide.
+
+
+
+3️⃣ 
+
+
+
+💡 En résumé : EIGRP est efficace, rapide à converger, et économe en ressources. 
+
